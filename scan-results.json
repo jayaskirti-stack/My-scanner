@@ -1,38 +1,59 @@
 {
-  "as_of": "2026-11-19",
-  "generated_at": "2026-11-20T19:11:58.403391+00:00",
+  "as_of": "2026-11-20",
+  "generated_at": "2026-11-23T22:47:55.066034+00:00",
   "universe_count": 501,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 2,
   "matches": [
     {
-      "symbol": "LGEINDIA",
-      "close": 1716.2,
-      "ma44": 1709.37,
-      "distance_pct": 0.4,
-      "date": "2026-11-19"
+      "symbol": "INFY",
+      "close": 1098.0,
+      "ma44": 1093.18,
+      "distance_pct": 0.44,
+      "date": "2026-11-20"
     },
     {
-      "symbol": "PTCIL",
-      "close": 23845.0,
-      "ma44": 23736.7,
-      "distance_pct": 0.46,
-      "date": "2026-11-19"
+      "symbol": "JSWINFRA",
+      "close": 341.25,
+      "ma44": 339.71,
+      "distance_pct": 0.45,
+      "date": "2026-11-20"
     },
     {
-      "symbol": "WHIRLPOOL",
-      "close": 830.3,
-      "ma44": 825.5,
+      "symbol": "VBL",
+      "close": 427.5,
+      "ma44": 425.35,
+      "distance_pct": 0.51,
+      "date": "2026-11-20"
+    },
+    {
+      "symbol": "BATAINDIA",
+      "close": 634.5,
+      "ma44": 630.82,
       "distance_pct": 0.58,
-      "date": "2026-11-19"
+      "date": "2026-11-20"
     },
     {
-      "symbol": "GRAPHITE",
-      "close": 785.25,
-      "ma44": 780.21,
-      "distance_pct": 0.65,
-      "date": "2026-11-19"
+      "symbol": "BSOFT",
+      "close": 303.15,
+      "ma44": 300.88,
+      "distance_pct": 0.76,
+      "date": "2026-11-20"
+    },
+    {
+      "symbol": "MPHASIS",
+      "close": 2420.0,
+      "ma44": 2401.56,
+      "distance_pct": 0.77,
+      "date": "2026-11-20"
+    },
+    {
+      "symbol": "FSL",
+      "close": 281.45,
+      "ma44": 279.26,
+      "distance_pct": 0.78,
+      "date": "2026-11-20"
     }
   ]
 }
