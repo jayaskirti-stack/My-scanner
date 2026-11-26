@@ -1,9 +1,24 @@
 {
-  "as_of": "2026-11-23",
-  "generated_at": "2026-11-25T20:33:30.041748+00:00",
+  "as_of": "2026-11-25",
+  "generated_at": "2026-11-26T20:21:12.618143+00:00",
   "universe_count": 501,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 2,
-  "matches": []
+  "matches": [
+    {
+      "symbol": "GILLETTE",
+      "close": 7211.5,
+      "ma44": 7165.78,
+      "distance_pct": 0.64,
+      "date": "2026-11-25"
+    },
+    {
+      "symbol": "GALLANTT",
+      "close": 550.55,
+      "ma44": 546.19,
+      "distance_pct": 0.8,
+      "date": "2026-11-25"
+    }
+  ]
 }
