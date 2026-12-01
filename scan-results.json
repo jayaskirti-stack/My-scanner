@@ -1,31 +1,24 @@
 {
-  "as_of": "2026-11-26",
-  "generated_at": "2026-11-27T20:07:40.671021+00:00",
+  "as_of": "2026-11-27",
+  "generated_at": "2026-12-01T00:12:39.918875+00:00",
   "universe_count": 501,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 2,
   "matches": [
     {
-      "symbol": "ENGINERSIN",
-      "close": 291.15,
-      "ma44": 291.02,
-      "distance_pct": 0.04,
-      "date": "2026-11-26"
-    },
-    {
-      "symbol": "BSOFT",
-      "close": 303.5,
-      "ma44": 302.22,
-      "distance_pct": 0.42,
-      "date": "2026-11-26"
+      "symbol": "MGL",
+      "close": 1077.3,
+      "ma44": 1070.03,
+      "distance_pct": 0.68,
+      "date": "2026-11-27"
     },
     {
       "symbol": "GILLETTE",
-      "close": 7209.5,
-      "ma44": 7169.45,
-      "distance_pct": 0.56,
-      "date": "2026-11-26"
+      "close": 7243.0,
+      "ma44": 7174.77,
+      "distance_pct": 0.95,
+      "date": "2026-11-27"
     }
   ]
 }
