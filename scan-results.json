@@ -1,10 +1,10 @@
 {
   "as_of": "2026-12-03",
-  "generated_at": "2026-12-03T13:40:31.313080+00:00",
-  "universe_count": 501,
+  "generated_at": "2026-12-04T19:49:16.711635+00:00",
+  "universe_count": 500,
   "scanned_count": 499,
-  "latest_candle_count": 497,
-  "failed_count": 2,
+  "latest_candle_count": 499,
+  "failed_count": 1,
   "matches": [
     {
       "symbol": "ADANIPOWER",
