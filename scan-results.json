@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-04",
-  "generated_at": "2026-12-08T00:39:35.955595+00:00",
+  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T22:31:23.301285+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "GABRIEL",
-      "close": 1445.9,
-      "ma44": 1440.26,
-      "distance_pct": 0.39,
-      "date": "2026-12-04"
+      "symbol": "ONGC",
+      "close": 225.98,
+      "ma44": 225.52,
+      "distance_pct": 0.2,
+      "date": "2026-12-07"
     },
     {
-      "symbol": "PAYTM",
-      "close": 1745.0,
-      "ma44": 1732.52,
-      "distance_pct": 0.72,
-      "date": "2026-12-04"
+      "symbol": "GALLANTT",
+      "close": 551.3,
+      "ma44": 545.89,
+      "distance_pct": 0.99,
+      "date": "2026-12-07"
     }
   ]
 }
