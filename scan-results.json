@@ -1,17 +1,24 @@
 {
-  "as_of": "2026-12-03",
-  "generated_at": "2026-12-04T19:49:16.711635+00:00",
+  "as_of": "2026-12-04",
+  "generated_at": "2026-12-08T00:39:35.955595+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "ADANIPOWER",
-      "close": 200.0,
-      "ma44": 198.16,
-      "distance_pct": 0.93,
-      "date": "2026-12-03"
+      "symbol": "GABRIEL",
+      "close": 1445.9,
+      "ma44": 1440.26,
+      "distance_pct": 0.39,
+      "date": "2026-12-04"
+    },
+    {
+      "symbol": "PAYTM",
+      "close": 1745.0,
+      "ma44": 1732.52,
+      "distance_pct": 0.72,
+      "date": "2026-12-04"
     }
   ]
 }
