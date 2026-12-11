@@ -1,24 +1,59 @@
 {
-  "as_of": "2026-12-07",
-  "generated_at": "2026-12-08T22:31:23.301285+00:00",
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-11T04:33:49.358327+00:00",
   "universe_count": 500,
   "scanned_count": 499,
-  "latest_candle_count": 499,
+  "latest_candle_count": 497,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "ONGC",
-      "close": 225.98,
-      "ma44": 225.52,
-      "distance_pct": 0.2,
-      "date": "2026-12-07"
+      "symbol": "BHARTIARTL",
+      "close": 2011.7,
+      "ma44": 2009.92,
+      "distance_pct": 0.09,
+      "date": "2026-12-11"
     },
     {
-      "symbol": "GALLANTT",
-      "close": 551.3,
-      "ma44": 545.89,
-      "distance_pct": 0.99,
-      "date": "2026-12-07"
+      "symbol": "RELIANCE",
+      "close": 1287.7,
+      "ma44": 1284.27,
+      "distance_pct": 0.27,
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "LTF",
+      "close": 265.9,
+      "ma44": 264.56,
+      "distance_pct": 0.51,
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "PTCIL",
+      "close": 24860.0,
+      "ma44": 24734.32,
+      "distance_pct": 0.51,
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "ICICIGI",
+      "close": 1677.6,
+      "ma44": 1664.95,
+      "distance_pct": 0.76,
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "GICRE",
+      "close": 333.25,
+      "ma44": 330.22,
+      "distance_pct": 0.92,
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "NTPC",
+      "close": 320.35,
+      "ma44": 317.23,
+      "distance_pct": 0.98,
+      "date": "2026-12-11"
     }
   ]
 }
