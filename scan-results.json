@@ -1,9 +1,59 @@
 {
-  "as_of": "2026-12-10",
-  "generated_at": "2026-12-12T04:23:50.790055+00:00",
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T05:07:37.468276+00:00",
   "universe_count": 500,
   "scanned_count": 499,
-  "latest_candle_count": 499,
+  "latest_candle_count": 497,
   "failed_count": 1,
-  "matches": []
+  "matches": [
+    {
+      "symbol": "LTF",
+      "close": 265.45,
+      "ma44": 265.07,
+      "distance_pct": 0.14,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "NHPC",
+      "close": 76.39,
+      "ma44": 76.21,
+      "distance_pct": 0.23,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "close": 1107.1,
+      "ma44": 1101.14,
+      "distance_pct": 0.54,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "IGL",
+      "close": 146.15,
+      "ma44": 145.3,
+      "distance_pct": 0.58,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "GABRIEL",
+      "close": 1472.0,
+      "ma44": 1462.06,
+      "distance_pct": 0.68,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "close": 10559.0,
+      "ma44": 10476.43,
+      "distance_pct": 0.79,
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "SUNDARMFIN",
+      "close": 4217.0,
+      "ma44": 4181.42,
+      "distance_pct": 0.85,
+      "date": "2026-12-16"
+    }
+  ]
 }
