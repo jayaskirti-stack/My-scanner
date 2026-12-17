@@ -1,31 +1,94 @@
 {
-  "as_of": "2026-12-15",
-  "generated_at": "2026-12-16T20:22:58.162872+00:00",
+  "as_of": "2026-12-17",
+  "generated_at": "2026-12-17T17:16:52.015648+00:00",
   "universe_count": 500,
   "scanned_count": 499,
-  "latest_candle_count": 499,
+  "latest_candle_count": 497,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "HEROMOTOCO",
-      "close": 5352.0,
-      "ma44": 5350.56,
+      "symbol": "NHPC",
+      "close": 76.36,
+      "ma44": 76.34,
       "distance_pct": 0.03,
-      "date": "2026-12-15"
+      "date": "2026-12-17"
     },
     {
-      "symbol": "LINDEINDIA",
-      "close": 6416.0,
-      "ma44": 6383.55,
-      "distance_pct": 0.51,
-      "date": "2026-12-15"
+      "symbol": "NTPC",
+      "close": 318.0,
+      "ma44": 317.9,
+      "distance_pct": 0.03,
+      "date": "2026-12-17"
     },
     {
-      "symbol": "BPCL",
-      "close": 301.0,
-      "ma44": 299.42,
-      "distance_pct": 0.53,
-      "date": "2026-12-15"
+      "symbol": "TVSMOTOR",
+      "close": 4345.0,
+      "ma44": 4343.77,
+      "distance_pct": 0.03,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "DEVYANI",
+      "close": 124.39,
+      "ma44": 124.05,
+      "distance_pct": 0.28,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "close": 2038.0,
+      "ma44": 2030.68,
+      "distance_pct": 0.36,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "UNIONBANK",
+      "close": 198.94,
+      "ma44": 198.08,
+      "distance_pct": 0.43,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "IGL",
+      "close": 146.45,
+      "ma44": 145.38,
+      "distance_pct": 0.74,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "JSWCEMENT",
+      "close": 123.32,
+      "ma44": 122.4,
+      "distance_pct": 0.75,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "close": 427.0,
+      "ma44": 423.28,
+      "distance_pct": 0.88,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "close": 1312.4,
+      "ma44": 1300.6,
+      "distance_pct": 0.91,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "GPIL",
+      "close": 211.27,
+      "ma44": 209.25,
+      "distance_pct": 0.97,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "close": 12050.0,
+      "ma44": 11931.11,
+      "distance_pct": 1.0,
+      "date": "2026-12-17"
     }
   ]
 }
