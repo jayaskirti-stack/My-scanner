@@ -1,52 +1,73 @@
 {
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-21T20:22:27.827982+00:00",
+  "as_of": "2026-12-22",
+  "generated_at": "2026-12-22T18:06:03.524619+00:00",
   "universe_count": 500,
   "scanned_count": 499,
-  "latest_candle_count": 499,
+  "latest_candle_count": 497,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "IEX",
-      "close": 110.08,
-      "ma44": 109.51,
-      "distance_pct": 0.52,
-      "date": "2026-12-18"
+      "symbol": "IGL",
+      "close": 145.82,
+      "ma44": 145.46,
+      "distance_pct": 0.25,
+      "date": "2026-12-22"
     },
     {
-      "symbol": "JSWCEMENT",
-      "close": 123.33,
-      "ma44": 122.59,
-      "distance_pct": 0.6,
-      "date": "2026-12-18"
+      "symbol": "IDFCFIRSTB",
+      "close": 81.0,
+      "ma44": 80.66,
+      "distance_pct": 0.42,
+      "date": "2026-12-22"
     },
     {
-      "symbol": "GODREJCP",
-      "close": 889.6,
-      "ma44": 883.99,
-      "distance_pct": 0.63,
-      "date": "2026-12-18"
+      "symbol": "SYNGENE",
+      "close": 430.95,
+      "ma44": 429.1,
+      "distance_pct": 0.43,
+      "date": "2026-12-22"
     },
     {
-      "symbol": "AJANTPHARM",
-      "close": 3357.3,
-      "ma44": 3331.99,
-      "distance_pct": 0.76,
-      "date": "2026-12-18"
+      "symbol": "JSWSTEEL",
+      "close": 1315.2,
+      "ma44": 1308.52,
+      "distance_pct": 0.51,
+      "date": "2026-12-22"
     },
     {
-      "symbol": "LTF",
-      "close": 267.3,
-      "ma44": 265.18,
-      "distance_pct": 0.8,
-      "date": "2026-12-18"
+      "symbol": "PRESTIGE",
+      "close": 1654.9,
+      "ma44": 1646.56,
+      "distance_pct": 0.51,
+      "date": "2026-12-22"
     },
     {
-      "symbol": "TMCV",
-      "close": 425.95,
-      "ma44": 422.53,
-      "distance_pct": 0.81,
-      "date": "2026-12-18"
+      "symbol": "TCS",
+      "close": 2533.0,
+      "ma44": 2519.34,
+      "distance_pct": 0.54,
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "NHPC",
+      "close": 77.1,
+      "ma44": 76.59,
+      "distance_pct": 0.66,
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "LENSKART",
+      "close": 712.05,
+      "ma44": 706.24,
+      "distance_pct": 0.82,
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "UBL",
+      "close": 1246.9,
+      "ma44": 1236.37,
+      "distance_pct": 0.85,
+      "date": "2026-12-22"
     }
   ]
 }
