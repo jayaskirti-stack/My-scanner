@@ -1,129 +1,31 @@
 {
-  "as_of": "2026-12-23",
-  "generated_at": "2026-12-23T18:01:52.536271+00:00",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-24T17:52:18.879216+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 497,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "AJANTPHARM",
-      "close": 3331.7,
-      "ma44": 3331.0,
-      "distance_pct": 0.02,
-      "date": "2026-12-23"
+      "symbol": "CHOLAFIN",
+      "close": 1743.1,
+      "ma44": 1740.01,
+      "distance_pct": 0.18,
+      "date": "2026-12-24"
     },
     {
-      "symbol": "ICICIGI",
-      "close": 1664.5,
-      "ma44": 1662.98,
-      "distance_pct": 0.09,
-      "date": "2026-12-23"
+      "symbol": "HINDALCO",
+      "close": 919.55,
+      "ma44": 917.57,
+      "distance_pct": 0.22,
+      "date": "2026-12-24"
     },
     {
-      "symbol": "IRCON",
-      "close": 106.36,
-      "ma44": 106.14,
-      "distance_pct": 0.21,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "close": 2515.0,
-      "ma44": 2507.91,
-      "distance_pct": 0.28,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "NTPC",
-      "close": 319.4,
-      "ma44": 318.5,
-      "distance_pct": 0.28,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "IDFCFIRSTB",
-      "close": 81.0,
-      "ma44": 80.77,
-      "distance_pct": 0.29,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "close": 1804.6,
-      "ma44": 1797.59,
-      "distance_pct": 0.39,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "CDSL",
-      "close": 1379.9,
-      "ma44": 1374.38,
-      "distance_pct": 0.4,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "INDIGO",
-      "close": 5412.5,
-      "ma44": 5388.14,
-      "distance_pct": 0.45,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "JSWCEMENT",
-      "close": 123.73,
-      "ma44": 123.18,
-      "distance_pct": 0.45,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "ABCAPITAL",
-      "close": 401.9,
-      "ma44": 399.36,
-      "distance_pct": 0.64,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "GRASIM",
-      "close": 3103.0,
-      "ma44": 3083.33,
-      "distance_pct": 0.64,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "IREDA",
-      "close": 116.74,
-      "ma44": 115.87,
-      "distance_pct": 0.75,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "BAJAJFINSV",
-      "close": 1825.9,
-      "ma44": 1811.42,
-      "distance_pct": 0.8,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "IGL",
-      "close": 146.75,
-      "ma44": 145.55,
-      "distance_pct": 0.82,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "GODREJPROP",
-      "close": 1814.7,
-      "ma44": 1799.66,
-      "distance_pct": 0.84,
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "DMART",
-      "close": 3466.0,
-      "ma44": 3436.33,
-      "distance_pct": 0.86,
-      "date": "2026-12-23"
+      "symbol": "ZENSARTECH",
+      "close": 548.85,
+      "ma44": 546.35,
+      "distance_pct": 0.46,
+      "date": "2026-12-24"
     }
   ]
 }
