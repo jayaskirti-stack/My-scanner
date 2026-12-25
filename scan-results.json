@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-24T17:52:18.879216+00:00",
+  "generated_at": "2026-12-25T17:53:00.909129+00:00",
   "universe_count": 500,
   "scanned_count": 499,
-  "latest_candle_count": 497,
+  "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
@@ -18,6 +18,13 @@
       "close": 919.55,
       "ma44": 917.57,
       "distance_pct": 0.22,
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "BIRET",
+      "close": 317.48,
+      "ma44": 316.23,
+      "distance_pct": 0.4,
       "date": "2026-12-24"
     },
     {
