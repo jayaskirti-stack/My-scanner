@@ -1,38 +1,108 @@
 {
-  "as_of": "2026-12-24",
-  "generated_at": "2026-12-28T21:37:47.048399+00:00",
+  "as_of": "2026-12-28",
+  "generated_at": "2026-12-29T18:59:15.996663+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "CHOLAFIN",
-      "close": 1743.1,
-      "ma44": 1740.01,
-      "distance_pct": 0.18,
-      "date": "2026-12-24"
+      "symbol": "LTF",
+      "close": 266.35,
+      "ma44": 266.31,
+      "distance_pct": 0.02,
+      "date": "2026-12-28"
     },
     {
-      "symbol": "HINDALCO",
-      "close": 919.55,
-      "ma44": 917.57,
-      "distance_pct": 0.22,
-      "date": "2026-12-24"
+      "symbol": "ICICIGI",
+      "close": 1665.9,
+      "ma44": 1664.24,
+      "distance_pct": 0.1,
+      "date": "2026-12-28"
     },
     {
-      "symbol": "BIRET",
-      "close": 317.48,
-      "ma44": 316.23,
+      "symbol": "GILLETTE",
+      "close": 7360.0,
+      "ma44": 7333.23,
+      "distance_pct": 0.37,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "close": 1825.0,
+      "ma44": 1817.8,
       "distance_pct": 0.4,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     {
-      "symbol": "ZENSARTECH",
-      "close": 548.85,
-      "ma44": 546.35,
-      "distance_pct": 0.46,
-      "date": "2026-12-24"
+      "symbol": "NHPC",
+      "close": 77.26,
+      "ma44": 76.93,
+      "distance_pct": 0.42,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "close": 1753.0,
+      "ma44": 1745.06,
+      "distance_pct": 0.45,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "close": 265.0,
+      "ma44": 263.69,
+      "distance_pct": 0.5,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "TECHNOE",
+      "close": 927.95,
+      "ma44": 921.26,
+      "distance_pct": 0.73,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "LENSKART",
+      "close": 717.25,
+      "ma44": 711.7,
+      "distance_pct": 0.78,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "PRESTIGE",
+      "close": 1674.9,
+      "ma44": 1661.51,
+      "distance_pct": 0.81,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "TATACAP",
+      "close": 340.85,
+      "ma44": 338.0,
+      "distance_pct": 0.84,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "EMAMILTD",
+      "close": 407.2,
+      "ma44": 403.78,
+      "distance_pct": 0.85,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "GESHIP",
+      "close": 1579.1,
+      "ma44": 1564.96,
+      "distance_pct": 0.9,
+      "date": "2026-12-28"
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "close": 405.15,
+      "ma44": 401.24,
+      "distance_pct": 0.97,
+      "date": "2026-12-28"
     }
   ]
 }
