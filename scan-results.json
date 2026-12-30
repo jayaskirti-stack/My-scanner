@@ -1,108 +1,94 @@
 {
-  "as_of": "2026-12-28",
-  "generated_at": "2026-12-29T18:59:15.996663+00:00",
+  "as_of": "2026-12-29",
+  "generated_at": "2026-12-30T23:20:56.332849+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "LTF",
-      "close": 266.35,
-      "ma44": 266.31,
-      "distance_pct": 0.02,
-      "date": "2026-12-28"
+      "symbol": "HUDCO",
+      "close": 153.96,
+      "ma44": 153.96,
+      "distance_pct": 0.0,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "ICICIGI",
-      "close": 1665.9,
-      "ma44": 1664.24,
-      "distance_pct": 0.1,
-      "date": "2026-12-28"
+      "symbol": "KPITTECH",
+      "close": 539.6,
+      "ma44": 539.45,
+      "distance_pct": 0.03,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "GILLETTE",
-      "close": 7360.0,
-      "ma44": 7333.23,
-      "distance_pct": 0.37,
-      "date": "2026-12-28"
+      "symbol": "JSWSTEEL",
+      "close": 1318.9,
+      "ma44": 1317.06,
+      "distance_pct": 0.14,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "BAJAJFINSV",
-      "close": 1825.0,
-      "ma44": 1817.8,
-      "distance_pct": 0.4,
-      "date": "2026-12-28"
+      "symbol": "OLECTRA",
+      "close": 999.35,
+      "ma44": 997.43,
+      "distance_pct": 0.19,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "NHPC",
-      "close": 77.26,
-      "ma44": 76.93,
-      "distance_pct": 0.42,
-      "date": "2026-12-28"
+      "symbol": "ABSLAMC",
+      "close": 899.05,
+      "ma44": 894.62,
+      "distance_pct": 0.5,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "CHOLAFIN",
-      "close": 1753.0,
-      "ma44": 1745.06,
-      "distance_pct": 0.45,
-      "date": "2026-12-28"
+      "symbol": "GABRIEL",
+      "close": 1480.7,
+      "ma44": 1472.93,
+      "distance_pct": 0.53,
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "IREDA",
+      "close": 117.85,
+      "ma44": 116.78,
+      "distance_pct": 0.91,
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "ICICIAMC",
+      "close": 2941.6,
+      "ma44": 2914.5,
+      "distance_pct": 0.93,
+      "date": "2026-12-29"
     },
     {
       "symbol": "WELSPUNLIV",
-      "close": 265.0,
-      "ma44": 263.69,
-      "distance_pct": 0.5,
-      "date": "2026-12-28"
+      "close": 267.45,
+      "ma44": 264.99,
+      "distance_pct": 0.93,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "TECHNOE",
-      "close": 927.95,
-      "ma44": 921.26,
-      "distance_pct": 0.73,
-      "date": "2026-12-28"
+      "symbol": "GRSE",
+      "close": 2150.1,
+      "ma44": 2129.92,
+      "distance_pct": 0.95,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "LENSKART",
-      "close": 717.25,
-      "ma44": 711.7,
-      "distance_pct": 0.78,
-      "date": "2026-12-28"
+      "symbol": "GLAND",
+      "close": 3325.1,
+      "ma44": 3293.38,
+      "distance_pct": 0.96,
+      "date": "2026-12-29"
     },
     {
-      "symbol": "PRESTIGE",
-      "close": 1674.9,
-      "ma44": 1661.51,
-      "distance_pct": 0.81,
-      "date": "2026-12-28"
-    },
-    {
-      "symbol": "TATACAP",
-      "close": 340.85,
-      "ma44": 338.0,
-      "distance_pct": 0.84,
-      "date": "2026-12-28"
-    },
-    {
-      "symbol": "EMAMILTD",
-      "close": 407.2,
-      "ma44": 403.78,
-      "distance_pct": 0.85,
-      "date": "2026-12-28"
-    },
-    {
-      "symbol": "GESHIP",
-      "close": 1579.1,
-      "ma44": 1564.96,
-      "distance_pct": 0.9,
-      "date": "2026-12-28"
-    },
-    {
-      "symbol": "ABCAPITAL",
-      "close": 405.15,
-      "ma44": 401.24,
+      "symbol": "EMCURE",
+      "close": 2220.1,
+      "ma44": 2198.88,
       "distance_pct": 0.97,
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     }
   ]
 }
