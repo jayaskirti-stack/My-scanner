@@ -1,94 +1,38 @@
 {
-  "as_of": "2026-12-29",
-  "generated_at": "2026-12-30T23:20:56.332849+00:00",
+  "as_of": "2026-12-30",
+  "generated_at": "2026-12-31T18:55:16.967277+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "HUDCO",
-      "close": 153.96,
-      "ma44": 153.96,
-      "distance_pct": 0.0,
-      "date": "2026-12-29"
+      "symbol": "JMFINANCIL",
+      "close": 110.62,
+      "ma44": 110.46,
+      "distance_pct": 0.15,
+      "date": "2026-12-30"
     },
     {
-      "symbol": "KPITTECH",
-      "close": 539.6,
-      "ma44": 539.45,
-      "distance_pct": 0.03,
-      "date": "2026-12-29"
+      "symbol": "ACMESOLAR",
+      "close": 410.55,
+      "ma44": 409.75,
+      "distance_pct": 0.2,
+      "date": "2026-12-30"
     },
     {
-      "symbol": "JSWSTEEL",
-      "close": 1318.9,
-      "ma44": 1317.06,
-      "distance_pct": 0.14,
-      "date": "2026-12-29"
+      "symbol": "NESTLEIND",
+      "close": 1290.1,
+      "ma44": 1282.02,
+      "distance_pct": 0.63,
+      "date": "2026-12-30"
     },
     {
-      "symbol": "OLECTRA",
-      "close": 999.35,
-      "ma44": 997.43,
-      "distance_pct": 0.19,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ABSLAMC",
-      "close": 899.05,
-      "ma44": 894.62,
-      "distance_pct": 0.5,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GABRIEL",
-      "close": 1480.7,
-      "ma44": 1472.93,
-      "distance_pct": 0.53,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "IREDA",
-      "close": 117.85,
-      "ma44": 116.78,
-      "distance_pct": 0.91,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ICICIAMC",
-      "close": 2941.6,
-      "ma44": 2914.5,
-      "distance_pct": 0.93,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "WELSPUNLIV",
-      "close": 267.45,
-      "ma44": 264.99,
-      "distance_pct": 0.93,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GRSE",
-      "close": 2150.1,
-      "ma44": 2129.92,
-      "distance_pct": 0.95,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "GLAND",
-      "close": 3325.1,
-      "ma44": 3293.38,
-      "distance_pct": 0.96,
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "EMCURE",
-      "close": 2220.1,
-      "ma44": 2198.88,
-      "distance_pct": 0.97,
-      "date": "2026-12-29"
+      "symbol": "MAZDOCK",
+      "close": 1876.5,
+      "ma44": 1863.42,
+      "distance_pct": 0.7,
+      "date": "2026-12-30"
     }
   ]
 }
