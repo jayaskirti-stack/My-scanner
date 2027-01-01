@@ -1,38 +1,157 @@
 {
-  "as_of": "2026-12-30",
-  "generated_at": "2026-12-31T18:55:16.967277+00:00",
+  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T18:57:36.866570+00:00",
   "universe_count": 500,
   "scanned_count": 499,
   "latest_candle_count": 499,
   "failed_count": 1,
   "matches": [
     {
-      "symbol": "JMFINANCIL",
-      "close": 110.62,
-      "ma44": 110.46,
-      "distance_pct": 0.15,
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "ACMESOLAR",
-      "close": 410.55,
-      "ma44": 409.75,
-      "distance_pct": 0.2,
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "NESTLEIND",
-      "close": 1290.1,
-      "ma44": 1282.02,
-      "distance_pct": 0.63,
-      "date": "2026-12-30"
-    },
-    {
       "symbol": "MAZDOCK",
-      "close": 1876.5,
-      "ma44": 1863.42,
-      "distance_pct": 0.7,
-      "date": "2026-12-30"
+      "close": 1866.0,
+      "ma44": 1865.97,
+      "distance_pct": 0.0,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "BEL",
+      "close": 406.3,
+      "ma44": 406.1,
+      "distance_pct": 0.05,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "close": 30400.0,
+      "ma44": 30381.36,
+      "distance_pct": 0.06,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "CIEINDIA",
+      "close": 377.15,
+      "ma44": 376.81,
+      "distance_pct": 0.09,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "SIGNATURE",
+      "close": 813.5,
+      "ma44": 812.35,
+      "distance_pct": 0.14,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "TCS",
+      "close": 2518.9,
+      "ma44": 2515.49,
+      "distance_pct": 0.14,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "NHPC",
+      "close": 77.5,
+      "ma44": 77.37,
+      "distance_pct": 0.17,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "CASTROLIND",
+      "close": 191.18,
+      "ma44": 190.83,
+      "distance_pct": 0.18,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "HCLTECH",
+      "close": 1434.5,
+      "ma44": 1430.29,
+      "distance_pct": 0.29,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "ABREL",
+      "close": 1211.6,
+      "ma44": 1207.57,
+      "distance_pct": 0.33,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "TECHM",
+      "close": 918.0,
+      "ma44": 914.05,
+      "distance_pct": 0.43,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "TITAGARH",
+      "close": 722.0,
+      "ma44": 718.01,
+      "distance_pct": 0.56,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "close": 1368.8,
+      "ma44": 1360.83,
+      "distance_pct": 0.59,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "close": 581.85,
+      "ma44": 577.96,
+      "distance_pct": 0.67,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "ITC",
+      "close": 296.3,
+      "ma44": 294.2,
+      "distance_pct": 0.71,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "close": 111.41,
+      "ma44": 110.5,
+      "distance_pct": 0.82,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "SYNGENE",
+      "close": 442.15,
+      "ma44": 438.51,
+      "distance_pct": 0.83,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "close": 408.2,
+      "ma44": 404.71,
+      "distance_pct": 0.86,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "TATACAP",
+      "close": 343.85,
+      "ma44": 340.77,
+      "distance_pct": 0.9,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "ZENTEC",
+      "close": 1827.8,
+      "ma44": 1811.27,
+      "distance_pct": 0.91,
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "PNB",
+      "close": 143.55,
+      "ma44": 142.23,
+      "distance_pct": 0.93,
+      "date": "2026-12-31"
     }
   ]
 }
